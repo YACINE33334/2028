@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sovereign Infrastructure | Island Dark</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --accent: #d4af37;
+            /* Metallic Gold to match strategic countries */
+            --bg: #050507;
+            --glass: rgba(15, 15, 17, 0.85);
+            --border: rgba(212, 175, 55, 0.15);
+            --text-main: #FFFFFF;
+            --text-dim: rgba(255, 255, 255, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 0 40px;
+        }
+
+        /* Hero Image - High End */
+        .hero-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 24px;
+            border: 1px solid var(--border);
+            margin-bottom: 60px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+        }
+
+        .header-section {
+            margin-bottom: 60px;
+            text-align: left;
+        }
+
+        .label {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 5px;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            padding: 4px 12px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+        }
+
+        h1 {
+            font-size: 52px;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #fff 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 300;
+            color: var(--text-dim);
+            margin-bottom: 40px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .content-card {
+            background: var(--glass);
+            backdrop-filter: blur(50px);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            padding: 40px;
+            position: relative;
+        }
+
+        .content-card.full {
+            grid-column: span 2;
+        }
+
+        h3 {
+            font-size: 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 24px;
+            font-weight: 300;
+        }
+
+        .stat-item {
+            border-left: 2px solid var(--accent);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: var(--text-main);
+        }
+
+        .footer-note {
+            margin-top: 100px;
+            padding: 40px;
+            background: rgba(212, 175, 55, 0.03);
+            border-radius: 20px;
+            text-align: center;
+            border: 1px dashed var(--border);
+            font-style: italic;
+            color: var(--text-dim);
+        }
+
+        .back-link {
+            position: fixed;
+            top: 40px;
+            left: 40px;
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            z-index: 100;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+            transform: translateX(-5px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        DASHBOARD
+    </a>
+
+    <div class="container">
+        <div class="header-section">
+            <span class="label">Architecture</span>
+            <h1>Sovereign Infrastructure & Private Hosting</h1>
+            <h2>The Architecture of Anonymity</h2>
+        </div>
+
+        <img src="sovereign_server_architecture.png" alt="Sovereign Server Architecture" class="hero-img">
+
+        <div class="content-card full">
+            <h3>Conceptual Foundation</h3>
+            <p><strong>Island Dark</strong> began in 2022 as a closed-circuit infrastructure project, dedicated to
+                providing Non-Custodial Hosting Solutions. We operate on a foundation of absolute privacy, where
+                identity is a choice, not a requirement. Our ecosystem is built on the principle of Zero-Knowledge
+                Architecture; we do not request personal data, we do not log origins, and we do not compromise.</p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="content-card">
+                <h3>Privacy by Design</h3>
+                <div class="stat-item">
+                    <strong>Identity-Less Access</strong>
+                    <p style="font-size: 14px;">Registration is limited to a unique Username and Password pair—no
+                        emails, no verification, no footprints.</p>
+                </div>
+                <div class="stat-item">
+                    <strong>Decentralized Settlement</strong>
+                    <p style="font-size: 14px;">We exclusively accept cryptographic assets (BTC/XMR) to ensure financial
+                        autonomy and a borderless service experience.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h3>Current Operations</h3>
+                <p>To ensure the stability of our sovereign nodes during a period of global digital restructuring,
+                    Island Dark is currently operating at <strong>Limited Capacity</strong>.</p>
+                <p>We are currently servicing a private circle of early-adopters and institutional partners exclusively.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            The public release of our Full-Spectrum Hosting Suite and decentralized cloud network is scheduled for Q1
+            2028. <br>
+            Until then, the platform remains in <strong>"Silent Operations" mode</strong>.
+        </div>
+    </div>
+
+</body>
+
+</html>
